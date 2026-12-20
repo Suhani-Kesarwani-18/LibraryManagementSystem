@@ -1,0 +1,33 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+
+# Protect databases, backups, and WAL/journal files (never commit private data)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+data/backups/
+*.sqlite
+*.sqlite3
+*.bak
+
+# Logs, exports, and debug/temp artifacts
+logs/*.log
+logs/*.log.*
+exports/*
+!exports/.gitkeep
+screenshots/*_debug.png
+screenshots/*_fixed*.png
+screenshots/font_test.png
+screenshots/sidebar_crop.png
+
+# Environment secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+
